@@ -6,13 +6,13 @@ Repository ini berisi proyek UTS Applied Artificial Intelligence (materi Sesi 1�
 ---
 
 ## Anggota Kelompok & Pembagian Tugas
-*(Silakan lengkapi nama dan NIM masing-masing anggota)*
 
 | No | Nama | NIM | Pembagian Tugas |
 | :---: | :--- | :--- | :--- |
-| 1 | [Nama Anggota 1] | [NIM] | Soal 4 — Biaya Premi Asuransi |
-| 2 | [Nama Anggota 2] | [NIM] | Soal 6 — Spesies Pinguin Palmer |
-| 3 | [Nama Anggota 3] | [NIM] | [Peran tambahan / Dokumentasi] |
+| 1 | Azmi Ittaqi Hammami | 241572010007 | Soal 4 — Biaya Premi Asuransi |
+| 2 | Aisyah | 241572010003 | Soal 4 / Soal 6 *(sesuaikan peran)* |
+| 3 | Rafly Ariel Hidayat | 241572010019 | Soal 4 / Soal 6 *(sesuaikan peran)* |
+| 4 | Muhammad Akmal Syarif | 241572010004 | Soal 4 / Soal 6 *(sesuaikan peran)* |
 
 ---
 
