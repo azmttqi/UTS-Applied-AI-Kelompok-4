@@ -5,14 +5,14 @@ Repository ini berisi proyek UTS Applied Artificial Intelligence (materi Sesi 1â
 
 ---
 
-## Anggota Kelompok & Pembagian Tugas
+## Anggota Kelompok
 
-| No | Nama | NIM | Pembagian Tugas |
-| :---: | :--- | :--- | :--- |
-| 1 | Azmi Ittaqi Hammami | 241572010007 | Soal 4 â€” Biaya Premi Asuransi |
-| 2 | Aisyah | 241572010003 | Soal 4 / Soal 6 *(sesuaikan peran)* |
-| 3 | Rafly Ariel Hidayat | 241572010019 | Soal 4 / Soal 6 *(sesuaikan peran)* |
-| 4 | Muhammad Akmal Syarif | 241572010004 | Soal 4 / Soal 6 *(sesuaikan peran)* |
+| No | Nama | NIM |
+| :---: | :--- | :--- |
+| 1 | Azmi Ittaqi Hammami | 241572010007 |
+| 2 | Aisyah | 241572010003 |
+| 3 | Rafly Ariel Hidayat | 241572010019 |
+| 4 | Muhammad Akmal Syarif | 241572010004 |
 
 ---
 
