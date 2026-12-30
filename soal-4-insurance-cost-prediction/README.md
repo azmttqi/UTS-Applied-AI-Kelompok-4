@@ -20,9 +20,14 @@ Perusahaan asuransi kesehatan ingin memperkirakan besar biaya medis tahunan (`ch
 - **Distribusi Target (`charges`):**
   - **Mean (\$13.270,42)** jauh di atas **Median (\$9.382,03)**.
   - Histogram menunjukkan sebaran **menceng ke kanan (*right-skewed*)**: mayoritas nasabah berbiaya rendah–menengah, sedangkan segelintir nasabah berbiaya sangat tinggi (hingga \$63.770) menarik rata-rata ke atas.
+
+![Distribusi Biaya Premi Asuransi](gambar/histogram_charges.png)
+
 - **Pengaruh Kolom `smoker`:**
   - Rata-rata biaya perokok (**\$32.050**) hampir **4 kali lipat** non-perokok (**\$8.434**).
   - Pada *scatter plot* `bmi` vs `charges`, perokok dengan obesitas (`bmi >= 30`) melonjak tajam ke kisaran rata-rata **\$41.558**, sedangkan pada non-perokok kenaikan BMI tidak memicu lonjakan drastis.
+
+![Hubungan BMI vs Charges Berdasarkan Status Perokok](gambar/scatter_bmi_smoker.png)
 
 ---
 
@@ -58,6 +63,9 @@ Kita membandingkan 3 model di dalam `Pipeline` menggunakan **5-Fold Cross-Valida
 ## 6. Segmentasi Nasabah dengan K-Means (`age`, `bmi`, `charges`)
 - **Preprocessing K-Means:** `np.log1p` pada `charges` (karena *skewed*) + `StandardScaler` pada ketiga kolom agar `charges` tidak mendominasi perhitungan jarak.
 - **Pemilihan `K = 4` (Elbow Method):** Inertia selalu turun saat `K` ditambah, sehingga tidak dipilih `K` dengan inertia terkecil. Penurunan mulai melandai di sekitar `K = 4`, dan 4 segmen masih mudah ditindaklanjuti oleh tim bisnis.
+
+![Elbow Method K-Means](gambar/elbow_kmeans.png)
+![Segmentasi Nasabah K-Means](gambar/cluster_kmeans.png)
 
 | Segmen | Profil Rata-rata (Nilai Asli) | Rekomendasi Aksi Bisnis |
 | :--- | :--- | :--- |
